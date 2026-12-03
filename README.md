@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Abinanthan AJ — Software Engineering & Applied AI" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
+    <img alt="Abinanthan AJ — Software Engineering & Applied AI" src="./assets/hero-dark.svg?v=2" width="100%" />
   </picture>
 </p>
 
@@ -24,11 +24,25 @@
 </p>
 
 <p align="center">
+  <a href="#about">About</a> &nbsp;·&nbsp;
   <a href="#projects">Projects</a> &nbsp;·&nbsp;
   <a href="#stack">Stack</a> &nbsp;·&nbsp;
   <a href="#credentials">Credentials</a> &nbsp;·&nbsp;
   <a href="#guestbook">Guestbook</a>
 </p>
+
+<a id="about"></a>
+### About
+
+<img align="right" src="./assets/avatar-card.png" width="128" alt="Abinanthan AJ" />
+
+I'm **Abinanthan AJ**, an Integrated M.Tech Software Engineering student at **Vellore Institute of Technology (2022–2027)** focused on backend systems, REST APIs, and applied AI.
+
+- **Building with:** Python, FastAPI, Java, Spring Boot, React, Docker, and MySQL
+- **Current focus:** LLM-assisted code diagnostics, real-time computer vision, and cloud architecture
+- **Languages:** English, Tamil
+
+<br clear="right" />
 
 <p align="center">
   <picture>

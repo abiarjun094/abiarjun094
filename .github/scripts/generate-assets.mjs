@@ -2,10 +2,6 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ASSETS_DIR = path.resolve(process.cwd(), "assets");
-const AVATAR_PATH = path.join(ASSETS_DIR, "avatar.jpg");
-const AVATAR_DATA_URI = fs.existsSync(AVATAR_PATH)
-  ? `data:image/jpeg;base64,${fs.readFileSync(AVATAR_PATH).toString("base64")}`
-  : "";
 const FONT_SANS =
   "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 const FONT_MONO =
@@ -80,34 +76,31 @@ function buildHeroSvg(mode) {
     <clipPath id="cardClip">
       <rect x="1" y="1" width="878" height="242" rx="16"/>
     </clipPath>
-    <clipPath id="avatarClip">
-      <rect x="714" y="40" width="116" height="116" rx="20"/>
-    </clipPath>
     <style>
       @keyframes pulseDot {
         0%, 100% { opacity: 1; transform: scale(1); }
         50% { opacity: 0.45; transform: scale(0.85); }
       }
       @keyframes roleCycle1 {
-        0%, 28% { opacity: 1; transform: translateY(0); }
-        33%, 95% { opacity: 0; transform: translateY(-6px); }
+        0%, 27% { opacity: 1; transform: translateY(0); }
+        30%, 97% { opacity: 0; transform: translateY(-6px); }
         100% { opacity: 1; transform: translateY(0); }
       }
       @keyframes roleCycle2 {
-        0%, 28% { opacity: 0; transform: translateY(6px); }
-        33%, 61% { opacity: 1; transform: translateY(0); }
-        66%, 100% { opacity: 0; transform: translateY(-6px); }
+        0%, 31% { opacity: 0; transform: translateY(6px); }
+        34%, 60% { opacity: 1; transform: translateY(0); }
+        63%, 100% { opacity: 0; transform: translateY(-6px); }
       }
       @keyframes roleCycle3 {
-        0%, 61% { opacity: 0; transform: translateY(6px); }
-        66%, 95% { opacity: 1; transform: translateY(0); }
-        100% { opacity: 0; transform: translateY(-6px); }
+        0%, 64% { opacity: 0; transform: translateY(6px); }
+        67%, 93% { opacity: 1; transform: translateY(0); }
+        96%, 100% { opacity: 0; transform: translateY(-6px); }
       }
-      @keyframes bar1 { 0%, 100% { height: 12px; y: 15px; } 50% { height: 22px; y: 6px; } }
-      @keyframes bar2 { 0%, 100% { height: 21px; y: 7px; } 50% { height: 10px; y: 18px; } }
-      @keyframes bar3 { 0%, 100% { height: 16px; y: 12px; } 50% { height: 24px; y: 5px; } }
-      @keyframes bar4 { 0%, 100% { height: 20px; y: 8px; } 50% { height: 11px; y: 17px; } }
-      @keyframes bar5 { 0%, 100% { height: 11px; y: 16px; } 50% { height: 19px; y: 9px; } }
+      @keyframes bar1 { 0%, 100% { height: 18px; y: 34px; } 50% { height: 42px; y: 10px; } }
+      @keyframes bar2 { 0%, 100% { height: 36px; y: 16px; } 50% { height: 14px; y: 38px; } }
+      @keyframes bar3 { 0%, 100% { height: 24px; y: 28px; } 50% { height: 46px; y: 6px; } }
+      @keyframes bar4 { 0%, 100% { height: 40px; y: 12px; } 50% { height: 20px; y: 32px; } }
+      @keyframes bar5 { 0%, 100% { height: 16px; y: 36px; } 50% { height: 34px; y: 18px; } }
       .dot-live { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
       .role1 { animation: roleCycle1 9s ease-in-out infinite; }
       .role2 { animation: roleCycle2 9s ease-in-out infinite; }
@@ -133,16 +126,16 @@ function buildHeroSvg(mode) {
   <circle class="dot-live" cx="54" cy="42" r="4" fill="${t.emerald}"/>
   <text x="68" y="46" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="11.5" font-weight="600" letter-spacing="0.4">VIT VELLORE · M.TECH INTEGRATED SWE (2022–2027)</text>
 
-  <!-- Language Pill -->
-  <rect x="434" y="28" width="136" height="28" rx="14" fill="${t.pill}" stroke="${t.pillBorder}" stroke-width="1"/>
-  <text x="502" y="46" text-anchor="middle" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="11" font-weight="500">TAMIL · ENGLISH</text>
+  <!-- Right Metadata Pill -->
+  <rect x="706" y="28" width="138" height="28" rx="14" fill="${t.pill}" stroke="${t.pillBorder}" stroke-width="1"/>
+  <text x="775" y="46" text-anchor="middle" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="11" font-weight="500">TAMIL · ENGLISH</text>
 
   <!-- Name & Headline -->
   <text x="36" y="110" fill="${t.text}" font-family="${FONT_SANS}" font-size="40" font-weight="700" letter-spacing="-0.8">Abinanthan AJ</text>
-  <text x="36" y="142" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="16" font-weight="400">Software Engineer building backend systems, clean APIs, and applied AI tools.</text>
+  <text x="36" y="142" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="16.5" font-weight="400">Software Engineer building backend systems, clean APIs, and applied AI tools.</text>
 
   <!-- Divider inside Hero -->
-  <line x1="36" y1="170" x2="674" y2="170" stroke="${t.border}" stroke-width="1"/>
+  <line x1="36" y1="170" x2="844" y2="170" stroke="${t.border}" stroke-width="1"/>
 
   <!-- Animated Role Ticker -->
   <rect x="36" y="186" width="520" height="34" rx="8" fill="${t.cardAlt}" stroke="${t.border}" stroke-width="1"/>
@@ -151,26 +144,16 @@ function buildHeroSvg(mode) {
   <text class="role2" x="76" y="207" fill="${t.text}" font-family="${FONT_MONO}" font-size="12.5">${escapeXml(roles[1])}</text>
   <text class="role3" x="76" y="207" fill="${t.text}" font-family="${FONT_MONO}" font-size="12.5">${escapeXml(roles[2])}</text>
 
-  <!-- Compact Signal Visualizer -->
-  <g transform="translate(568, 186)">
-    <rect x="0" y="0" width="106" height="34" rx="8" fill="${t.cardAlt}" stroke="${t.border}" stroke-width="1"/>
-    <rect class="b1" x="23" y="12" width="6" height="14" rx="3" fill="url(#accentGrad)"/>
-    <rect class="b2" x="36" y="7" width="6" height="21" rx="3" fill="url(#accentGrad)"/>
-    <rect class="b3" x="49" y="10" width="6" height="17" rx="3" fill="url(#accentGrad)"/>
-    <rect class="b4" x="62" y="8" width="6" height="20" rx="3" fill="url(#accentGrad)"/>
-    <rect class="b5" x="75" y="14" width="6" height="12" rx="3" fill="url(#accentGrad)"/>
+  <!-- Minimal Signal Visualizer -->
+  <g transform="translate(736, 92)">
+    <rect x="0" y="0" width="108" height="62" rx="12" fill="${t.cardAlt}" stroke="${t.border}" stroke-width="1"/>
+    <rect class="b1" x="20" y="24" width="8" height="24" rx="4" fill="url(#accentGrad)"/>
+    <rect class="b2" x="35" y="16" width="8" height="32" rx="4" fill="url(#accentGrad)"/>
+    <rect class="b3" x="50" y="20" width="8" height="28" rx="4" fill="url(#accentGrad)"/>
+    <rect class="b4" x="65" y="12" width="8" height="36" rx="4" fill="url(#accentGrad)"/>
+    <rect class="b5" x="80" y="26" width="8" height="22" rx="4" fill="url(#accentGrad)"/>
   </g>
-
-  <!-- Right Bento Portrait Card -->
-  <rect x="700" y="26" width="144" height="194" rx="18" fill="${t.cardAlt}" stroke="${t.border}" stroke-width="1"/>
-  <rect x="712" y="38" width="120" height="120" rx="22" fill="url(#accentGrad)" opacity="0.9"/>
-  <rect x="714" y="40" width="116" height="116" rx="20" fill="#FFFFFF"/>
-  ${AVATAR_DATA_URI ? `<image x="714" y="40" width="116" height="116" href="${AVATAR_DATA_URI}" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>` : ""}
-  <rect x="714" y="40" width="116" height="116" rx="20" stroke="${t.border}" stroke-width="1"/>
-  <circle cx="822" cy="148" r="7" fill="${t.cardAlt}"/>
-  <circle class="dot-live" cx="822" cy="148" r="4.5" fill="${t.emerald}"/>
-  <text x="772" y="182" text-anchor="middle" fill="${t.text}" font-family="${FONT_MONO}" font-size="11.5" font-weight="700">CGPA 7.10</text>
-  <text x="772" y="201" text-anchor="middle" fill="${t.accent2}" font-family="${FONT_MONO}" font-size="10.5" font-weight="600">AWS CERTIFIED</text>
+  <text x="844" y="207" text-anchor="end" fill="${t.textSubtle}" font-family="${FONT_MONO}" font-size="11.5">CGPA 7.10 · AWS CLOUD PRACTITIONER</text>
 </svg>`;
 }
 
