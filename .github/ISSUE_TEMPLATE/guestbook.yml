@@ -1,0 +1,17 @@
+name: Sign Guestbook
+description: Leave a short note on my GitHub profile README.
+title: "[Guestbook] Note"
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leave a brief note below. Once submitted, an automated workflow will add your handle and message to my profile README (plain text, max 160 characters) and close this issue.
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+      description: Plain text only (up to 160 characters).
+      placeholder: Hello! Nice projects.
+    validations:
+      required: true
