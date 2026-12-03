@@ -1,84 +1,167 @@
-## Abinanthan AJ
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Abinanthan AJ — Software Engineering & Applied AI" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</p>
 
-M.Tech Integrated Software Engineering at VIT Vellore (2022–2027) · Tamil, English
+<p align="center">
+  <a href="mailto:abiarjun094@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-abiarjun094%40gmail.com-131924?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=192231" />
+  </a>
+  <a href="https://github.com/abiarjun094">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-@abiarjun094-131924?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=192231" />
+  </a>
+  <!--
+  <a href="https://www.linkedin.com/in/your-handle">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-131924?style=for-the-badge&logo=linkedin&logoColor=6366F1&labelColor=192231" />
+  </a>
+  -->
+  <a href="https://github.com/abiarjun094/abiarjun094/issues/new?template=guestbook.yml">
+    <img alt="Leave a Note" src="https://img.shields.io/badge/Guestbook-Leave_a_Note-131924?style=for-the-badge&logo=githubactions&logoColor=10B981&labelColor=192231" />
+  </a>
+</p>
 
-[abiarjun094@gmail.com](mailto:abiarjun094@gmail.com) · [GitHub](https://github.com/abiarjun094)<!-- · [LinkedIn](https://www.linkedin.com/in/your-handle) -->
+<p align="center">
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#credentials">Credentials</a> &nbsp;·&nbsp;
+  <a href="#guestbook">Guestbook</a>
+</p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg" />
+    <img alt="Tech stack marquee" src="./assets/marquee-dark.svg" width="100%" />
+  </picture>
+</p>
 
-Building backend services, REST APIs, and applied AI tools. Mostly working with Python, Java, FastAPI, and Spring Boot.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
 
----
+<a id="projects"></a>
+### Selected Projects
 
-### Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-codalis-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-codalis-light.svg" />
+  <img alt="Codalis AI — Intelligent Code Analysis Platform" src="./assets/project-codalis-dark.svg" width="100%" />
+</picture>
 
 <details open>
-<summary><strong>Codalis AI</strong> — Intelligent code analysis platform &nbsp;·&nbsp; <code>Python</code> <code>FastAPI</code> <code>LLMs</code> <code>Docker</code> <code>React</code></summary>
+<summary>Architecture &amp; engineering highlights</summary>
 
 <br>
 
-- Engineered a diagnostic pipeline combining static analysis and LLMs to surface root causes of bugs and security issues across scanned files.
-- Built modular REST APIs with structured JSON payloads between the backend engine and React dashboard, reducing manual review time by 60%.
-- Automated step-by-step resolution explanations and refactoring guides for faster debugging.
+- Engineered a diagnostic pipeline combining static analysis and LLMs to pinpoint root causes of software bugs and security issues across 100% of scanned files.
+- Built modular FastAPI REST endpoints with structured JSON request/response payloads between the analysis engine and React dashboard, reducing manual code review time by 60%.
+- Automated step-by-step resolution explanations and refactoring guidance for faster debugging.
 
 </details>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-accessibility-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-accessibility-light.svg" />
+  <img alt="AI Virtual Assistant and Accessibility Tool" src="./assets/project-accessibility-dark.svg" width="100%" />
+</picture>
 
 <details>
-<summary><strong>AI Virtual Assistant &amp; Accessibility Tool</strong> — Hands-free desktop control &nbsp;·&nbsp; <code>Python</code> <code>OpenCV</code> <code>TensorFlow</code> <code>PyTorch</code></summary>
+<summary>Architecture &amp; engineering highlights</summary>
 
 <br>
 
-- Automated desktop navigation and user workflows using real-time hand and head tracking at 30+ FPS.
-- Designed a hands-free control interface focused on usability and straightforward onboarding.
-- Integrated a Text-to-Speech (TTS) module with multi-voice playback controls and instant MP3 export.
+- Automated desktop navigation and user workflows using Python scripting with real-time hand and head tracking at 30+ FPS.
+- Streamlined complex system controls into an intuitive, hands-free interface focused on usability and smooth onboarding.
+- Integrated a customizable Text-to-Speech (TTS) module with multi-voice playback controls and instant MP3 export.
 
 </details>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-storage-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-storage-light.svg" />
+  <img alt="Secure File Storage System" src="./assets/project-storage-dark.svg" width="100%" />
+</picture>
 
 <details>
-<summary><strong>Secure File Storage System</strong> — Multi-user encrypted storage &nbsp;·&nbsp; <code>Java</code> <code>Spring Boot</code> <code>Spring Security</code> <code>MySQL</code></summary>
+<summary>Architecture &amp; engineering highlights</summary>
 
 <br>
 
-- Built a multi-user storage platform with Role-Based Access Control (RBAC), AES-256 encryption, and BCrypt authentication.
-- Implemented structured MySQL audit logs and real-time session monitoring to trace access errors and maintain 99.9% reliability.
-- Created an administrative dashboard for configuring security policies and resolving user-level permission issues.
+- Developed a multi-user platform with Role-Based Access Control (RBAC), AES-256 encryption, and BCrypt authentication.
+- Implemented real-time session monitoring and structured MySQL audit logs to trace access errors and maintain 99.9% system reliability.
+- Built an administrative dashboard for configuring security policies and resolving user-level permission issues.
 
 </details>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
 
-### Stack
+<a id="stack"></a>
+### Stack &amp; Tooling
 
-| Area | Technologies & Tools |
+| Domain | Technologies &amp; Concepts |
 | :--- | :--- |
-| Languages & Scripting | Python, Java, SQL, HTML/CSS, Google Apps Script, Automation Scripting |
-| Frameworks & AI | FastAPI, Spring Boot, Spring Security, React, OpenCV, TensorFlow, PyTorch, AI Agents |
-| APIs & Infrastructure | REST APIs, JSON, Webhooks, Docker, MySQL, Git, GitHub, Postman |
+| **Languages &amp; Scripting** | Python, Java, SQL, HTML/CSS, Google Apps Script, Automation Scripting |
+| **Frameworks &amp; AI** | FastAPI, Spring Boot, Spring Security, React, OpenCV, TensorFlow, PyTorch, AI Agents |
+| **APIs &amp; Infrastructure** | REST APIs, JSON, Webhooks, Docker, MySQL, Git, GitHub, Postman, Root-Cause Troubleshooting |
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
 
-### Education & Certifications
+<a id="credentials"></a>
+### Education &amp; Certifications
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/credentials-light.svg" />
+  <img alt="Education and Certifications" src="./assets/credentials-dark.svg" width="100%" />
+</picture>
 
 <details>
-<summary>View academic background and credentials</summary>
+<summary>Full credential breakdown</summary>
 
 <br>
 
-**Education**
-- **Vellore Institute of Technology, Vellore** — M.Tech in Integrated Software Engineering (2022–2027) · CGPA: 7.10
-
-**Certifications**
+- **Vellore Institute of Technology, Vellore** — M.Tech in Integrated Software Engineering (2022–2027) · CGPA: `7.10`
 - **AWS** — Certified Cloud Practitioner
 - **HackerRank** — SQL (Basic, Intermediate), Python (Basic), Java (Basic)
 - **Forage** — AWS Solutions Architecture, Commonwealth Bank Introduction to Software Engineering
 
 </details>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
 
+<a id="guestbook"></a>
 ### Guestbook
 
-Leave a short note on my profile via [GitHub Issues](https://github.com/abiarjun094/abiarjun094/issues/new?template=guestbook.yml) — a workflow adds it here automatically.
+Leave a short note via [GitHub Issues](https://github.com/abiarjun094/abiarjun094/issues/new?template=guestbook.yml) — a GitHub Actions workflow validates and adds it below automatically.
 
 <details>
 <summary>Recent notes</summary>
